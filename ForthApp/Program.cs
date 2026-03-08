@@ -78,7 +78,40 @@ namespace ForthApp
 
             #endregion
 
+            #region Q3 : Student Grades Matrix
 
+            //int[,] grades = new int[3, 4];
+
+            //for (int student = 0; student < 3; student++)
+            //{
+            //    Console.WriteLine($"student {student + 1} grades: ");
+            //    for(int subject = 0;subject < 4; subject++)
+            //    {
+            //        Console.WriteLine($"subject {subject + 1}: ");
+            //        grades[student,subject] = int.Parse(Console.ReadLine()!);
+            //    }
+            //}
+
+            //int totalall = 0;
+
+            //for (int student = 0;student < 3; student++)
+            //{
+            //    int studentsum = 0;
+
+            //    for(int subject = 0; subject < 4; subject++)
+            //    {
+            //        studentsum += grades[student, subject];
+            //    }
+            //    double studentAvg = (double) studentsum / 4;
+            //    totalall += studentsum;
+
+            //    Console.WriteLine($"Student {student + 1} Average: {studentAvg:F2}");
+            //}
+
+            //double classAverage = (double)totalall / (3 * 4);
+            //Console.WriteLine($"Class Average: {classAverage:F2}");
+
+            #endregion
 
 
 
