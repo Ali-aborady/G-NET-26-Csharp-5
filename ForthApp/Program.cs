@@ -151,7 +151,22 @@ namespace ForthApp
 
             #endregion
 
+            #region Q5 : Circle Calculator with out
 
+            //static void CalculateCircle(double radius , out double Area , out double Circumference)
+            //{
+            //    Area = Math.PI * radius * radius;
+            //    Circumference = 2 * Math.PI * radius;
+            //}
+
+            //Console.Write("Enter raduis: ");
+            //double raduis = double.Parse(Console.ReadLine());
+
+            //CalculateCircle(raduis, out double area, out double circumference);
+            //Console.WriteLine($"Area          = {area:F2}");
+            //Console.WriteLine($"Circumference = {circumference:F2}");
+
+            #endregion
 
 
         }
