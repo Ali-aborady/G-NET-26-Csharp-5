@@ -113,7 +113,43 @@ namespace ForthApp
 
             #endregion
 
+            #region Q4 : Basic Calculator Functions
 
+            //static double Add(double a, double b) => a + b;
+            //static double Subtract(double a, double b) => a - b;
+            //static double Multiply(double a, double b) => a * b;
+
+            //static double Divide(double a, double b)
+            //{
+            //    if (b == 0) 
+            //    {
+            //        Console.WriteLine("Error: Cannot divide by zero!");
+            //        return double.NaN; // Not a number , must be return double Bec.its required
+            //    }
+            //    return a / b;
+            //}
+
+            //Console.Write("Enter first number: ");
+            //double num1 = double.Parse(Console.ReadLine());
+
+            //Console.Write("Enter second number: ");
+            //double num2 = double.Parse(Console.ReadLine());
+
+            //Console.Write("Enter operation (+, -, *, /): ");
+            //char op = Console.ReadLine()![0]; // put [0] to take first char in word ,if user write "+4*" ,take + 
+
+            //double result = op switch
+            //{
+            //    '+' => Add(num1, num2),
+            //    '-' => Subtract(num1, num2),
+            //    '*' => Multiply(num1, num2),
+            //    '/' => Divide(num1, num2),
+            //    _ => throw new Exception("Invalid Opeartor")
+            //};
+
+            //Console.WriteLine($"Result: {result}");
+
+            #endregion
 
 
 
