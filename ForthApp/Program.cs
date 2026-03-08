@@ -168,7 +168,60 @@ namespace ForthApp
 
             #endregion
 
+            #region Build a mini Student Grade Manager that combines all three topics.
 
+            //static Grade GetGrade(int score)
+            //{
+            //    if (score >= 90) return Grade.A;
+            //    if (score >= 80) return Grade.B;
+            //    if (score >= 70) return Grade.C;
+            //    if (score >= 60) return Grade.D;
+            //    return Grade.F;
+            //}
+
+            //static double CalculateAverage(int[] scores)
+            //{
+            //    int sum = 0;
+            //    foreach (var score in scores)
+            //    {
+            //        sum += score;
+            //    }
+            //    return (double)sum / scores.Length;
+            //}
+
+            //static void GetMinMax(int[] scores, out int Min, out int Max)
+            //{
+            //    Min = scores[0];
+            //    Max = scores[0];
+            //    foreach (int score in scores)
+            //    {
+            //        if (score > Max) Max = score;
+            //        if (score < Min) Min = score;
+            //    }
+            //}
+
+            //int[] scores = new int[5];
+
+            //for (int i = 0; i < scores.Length; i++)
+            //{
+            //    Console.WriteLine($"Enter score foe student {i + 1}: ");
+            //    scores[i] = int.Parse(Console.ReadLine()!);
+            //}
+            //Console.WriteLine("\n--- Report ---");
+            //for (int i = 0; i < 5; i++)
+            //{
+            //    Grade grade = GetGrade(scores[i]);
+            //    Console.WriteLine($"Student {i + 1}:{scores[i]} -> Grade: {grade} ");
+            //}
+
+            //double average = CalculateAverage(scores);
+            //GetMinMax(scores, out int min, out int max);
+
+            //Console.WriteLine($"Average:       {average:F1}");
+            //Console.WriteLine($"Highest Score: {max}");
+            //Console.WriteLine($"Lowest Score:  {min}");
+
+            #endregion
         }
     }
 }
